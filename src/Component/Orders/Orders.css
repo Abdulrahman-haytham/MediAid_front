@@ -1,0 +1,18 @@
+
+.select-order{
+    color: black;
+    background-color: var(--main--color) !important;
+    border: none;
+    width: fit-content !important;
+
+}
+.drop-down-order button{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.drop-down-order button::after{
+    color: rgb(88, 10, 112);
+}

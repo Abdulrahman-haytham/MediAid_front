@@ -1,0 +1,4 @@
+
+.label-color  label{
+    color: var(--form--color);
+}

@@ -1,0 +1,33 @@
+.card-kafu {
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    height: 235px;
+    justify-content: space-between;
+    box-shadow: 0 0 15px var(--main--color);
+    transition: transform 0.3s ease;
+  }
+  
+  .card-pro:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card-pro .btn-card {
+    border: none;
+    border-radius: 0 0 12px 12px;
+    font-size: small;
+    padding: 8px;
+    width: 100%;
+    background-color: #eee;
+  }
+  
+  .card-text {
+    font-size: 0.95rem;
+    color: #444;
+  }
+  @media (max-width: 768px) {
+    .card-kafu {
+      max-width: 350px;
+      margin: 0 auto; /* لتوسيط البطاقة */
+    }
+  }

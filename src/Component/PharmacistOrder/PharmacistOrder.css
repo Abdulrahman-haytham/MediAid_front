@@ -1,0 +1,41 @@
+.txt-details {
+    font-size: larger;
+    line-height: 2;
+    font-family: monospace;
+    font-size: medium;
+
+
+  }
+  
+  .order-details {
+    display: flex;
+    flex-wrap: wrap;
+    /* gap: 1rem; */
+    justify-content: space-between;
+
+  }
+  
+  .order-details .txt-details {
+    flex: 1 1 calc(50% - 1rem); 
+    min-width: 240px;
+    padding-right: 7%;
+  }
+  .order-details .txt-details .label ,
+  .email-detail .label{
+    color: var(--form--color);
+    /* font-style: italic; */
+  }
+  /* الايميل لوحده بالنص */
+  .email-detail {
+    font-size: larger;
+    line-height: 2;
+    font-family: monospace;
+    font-size: medium;
+
+  }
+  .txt-detail{
+    font-size: larger;
+    line-height: 2;
+    font-family: monospace;
+  }
+  

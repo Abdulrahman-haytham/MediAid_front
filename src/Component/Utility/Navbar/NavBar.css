@@ -1,0 +1,148 @@
+.nav-bar{
+    background-color: rgb(241, 240, 240);
+    /* position: fixed; */
+    width: 100%;
+    z-index: 2;
+}
+.logo{
+    width: 190px;
+    height: 73px;
+    margin: auto;
+    /* background-color: inherit; */
+
+}
+.search-bg{
+    background-color: var(--main--color);
+    width: 100%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+     
+    
+}
+.kafo {
+    font-weight: 300;
+    border: none;
+    background-color: inherit;
+    font-family: cursive;
+    /* font-size: larger; */
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+    color: #000;
+}
+
+.kafo:hover {
+    
+    color: #000;
+
+    font-weight: 300;
+    font-family: cursive;
+    transform: scale(0.9);
+}
+
+
+.search{
+    border:1px solid white;
+    background-color:inherit;
+    color: white;
+    font-weight: bold;
+  
+}
+.search:hover{
+    background-color:var(--second--color);
+    transition: 0.3s;
+
+    color: white;
+    border:1px solid white;
+
+}
+.icons{
+    cursor: pointer;
+    font-size: larger;
+    
+
+}
+.icons a:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+        transform: 0.3s;
+    
+
+}
+.login{
+    background-color: inherit;
+    color: white;
+    border: none;
+}
+.drop-border{
+    border: revert-layer;
+    background-color: inherit;
+}
+
+.welcome{
+    color: white;
+    font-family: Almarai;
+    font-size: 16px;
+    font-weight: 1000;
+    margin: auto;
+}
+/* .num-in-cart{
+    position: absolute;
+    height: 14px;
+    width: 14px;
+    background-color: gray;
+    top: 0px;
+    right: -4px;
+    border-radius: 50%;
+    font-size: xx-small;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+.sidebar.active {
+    transform: translateX(-100%);
+}
+/* .search-dropdown {
+  background-color: white;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 0.25rem;
+} */
+.search-dropdown {
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  background-color: #fff;
+}
+
+.list-hover:hover {
+  background-color: #f1f1f1;
+  cursor: pointer;
+}
+
+.num-in-cart {
+     position: absolute;
+    top: -3px;
+    right: -7px;
+    background-color: red;
+    color: white;
+    font-size: 0.75rem;
+    padding: 0px 4px;
+    border-radius: 50%;
+}
+
+.no-caret .dropdown-toggle::after {
+    display: none !important;
+  }
+  @media (max-width: 768px) {
+    .dropdown-menu {
+      position: absolute !important;
+      right: -100px;
+      left: auto;
+      z-index: 1050;
+      min-width: 120px;
+    }
+  }
+  

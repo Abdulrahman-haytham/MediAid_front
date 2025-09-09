@@ -1,0 +1,33 @@
+.form-pharmacy {
+    padding: 40px;
+    max-width: 950px;
+    width: 100%;
+    margin: auto;
+    background-color: #f7f7f7;
+    border-radius: 16px;
+    box-shadow: 0 0 12px var(--second--color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .form-label{
+    color:var(--form--color);
+    margin-top:10px
+  }
+  .form-pharmacy .form-control {
+    width: 100%;
+  }
+  
+  @media (min-width: 768px) {
+    .form-pharmacy .form-group {
+      margin-bottom: 1.5rem;
+      
+    }
+    }
+     @media (max-width: 768px) {
+    
+    .form-pharmacy{
+      box-shadow: none;
+    }
+     }
+  

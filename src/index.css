@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+:root{
+    --main--color:#990394e6;
+    --second--color:  #750071e6;
+    --form--color: rgb(116, 3, 101)
+}
+body{
+  background:white
+        
+  /* radial-gradient(ellipse at center, rgba(12, 12, 12,.1) 0%, #cecbcb 90%); */
+  /* radial-gradient(ellipse at center, rgb(204, 203, 203) 0%, #faf8f8 90%); */
+
+}
+a {
+  text-decoration: none !important;
+  color: black  ;
+  
+}
+.btn-submit {
+  height: 46px;
+  /* width: 374px; */
+  border-radius: 9px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  display: block;
+  background-color: var(--main--color);
+  
+}
+.btn-submit:hover {
+  background-color: #7e7e7e;
+  transition: 0.3s;
+
+border: 1px solid #7e7e7e;
+}
+
+.title-text{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 10px;
+  font-size: larger;
+  font-weight: 400;
+  /* width: fit-content; */
+
+}
+.btn-modal{
+  background-color: var(--main--color);
+  border: none;
+  /* width: fit-content; */
+  color: white;
+  padding: 8px;
+  border-radius: 4px;
+
+}
+.btn-modal:hover{
+  background-color: var(--second--color);
+  border: none;
+  color: white;
+
+  transition: 0.3s;
+
+
+}
+.drop-item:focus{
+  background-color: inherit !important;
+  color: inherit;
+}
